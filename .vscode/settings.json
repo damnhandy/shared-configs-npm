@@ -1,0 +1,44 @@
+{
+  "prettier.requireConfig": true,
+  // Default (format when you paste)
+  "editor.formatOnPaste": true,
+  // Default (format when you save)
+  "editor.formatOnSave": true,
+  // Use prettier as the default formatter
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  // Hide generated .d.ts and .js files if they have a corresponding .ts file
+
+  "java.compile.nullAnalysis.mode": "automatic",
+  "java.configuration.updateBuildConfiguration": "disabled",
+  "cSpell.words": [
+    "appuser",
+    "Bootstrapless",
+    "camelcase",
+    "CODECATALYST",
+    "Configurer",
+    "Configurers",
+    "damnhandy",
+    "dbmigrator",
+    "dbname",
+    "demoapp",
+    "elasticloadbalancingv",
+    "Fargate",
+    "JDBC",
+    "mebibytes",
+    "polysync",
+    "POWERTOOLS",
+    "servicenetwork",
+    "specializer",
+    "springboot",
+    "svcs",
+    "syncpack"
+  ],
+  "[javascript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+
+  "[markdown]": {
+    "editor.wordWrapColumn": 120,
+    "editor.wordWrap": "wordWrapColumn"
+  }
+}

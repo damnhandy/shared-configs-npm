@@ -1,0 +1,53 @@
+{
+  "name": "eslint-config",
+  "description": "",
+  "version": "1.0.0",
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "main": "./index.mjs",
+  "exports": {
+    ".": {
+      "default": "./index.mjs"
+    }
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "postinstall": "echo \"Testing postinstall.\""
+  },
+  "dependencies": {
+    "@eslint/js": "^9",
+    "eslint": "<10",
+    "eslint-config-prettier": "^10",
+    "eslint-import-resolver-typescript": "^4",
+    "eslint-plugin-import": "^2",
+    "eslint-plugin-jest": "^28",
+    "eslint-plugin-prettier": "^5",
+    "eslint-plugin-unicorn": "^59",
+    "globals": "^16.2.0",
+    "typescript-eslint": "^8.34.1"
+  },
+  "peerDependencies": {
+    "@eslint/js": "^9",
+    "eslint": "<10",
+    "eslint-config-prettier": "^10",
+    "eslint-import-resolver-typescript": "^4",
+    "eslint-plugin-import": "^2",
+    "eslint-plugin-jest": "^28",
+    "eslint-plugin-prettier": "^5",
+    "eslint-plugin-unicorn": "^59",
+    "globals": "^16.2.0",
+    "typescript-eslint": "^8.34.1",
+    "prettier": "<4",
+    "typescript": "<6"
+  },
+  "devDependencies": {
+    "eslint": "^9",
+    "prettier": "^3.5.3",
+    "typescript": "~5.5.4"
+  },
+  "keywords": []
+}

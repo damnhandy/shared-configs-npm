@@ -1,0 +1,14 @@
+{
+  "name": "syncpack-config",
+  "description": "",
+  "version": "1.0.0",
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "main": "index.cjs",
+  "publishConfig": {
+    "access": "public"
+  },
+  "devDependencies": {},
+  "keywords": []
+}

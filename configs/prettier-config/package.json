@@ -1,0 +1,22 @@
+{
+  "name": "prettier-config",
+  "description": "",
+  "version": "1.0.0",
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "main": "./index.mjs",
+  "exports": {
+    ".": {
+      "default": "./index.mjs"
+    }
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "peerDependencies": {
+    "prettier": "<4"
+  },
+  "devDependencies": {},
+  "keywords": []
+}

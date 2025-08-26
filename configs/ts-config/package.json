@@ -1,0 +1,14 @@
+{
+  "name": "ts-config",
+  "description": "Typescript config module.",
+  "version": "1.0.0",
+  "license": "MIT",
+  "main": "index.json",
+  "type": "module",
+  "publishConfig": {
+    "access": "public"
+  },
+  "peerDependencies": {
+    "typescript": "<6"
+  }
+}

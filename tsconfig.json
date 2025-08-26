@@ -1,0 +1,5 @@
+{
+  "extends": "./configs/ts-config/index.json",
+
+  "exclude": ["configs/**/*", "*.config.mjs", "**/*.config.js", "**/dist/**/*", "coverage/**/*"]
+}

@@ -1,0 +1,57 @@
+{
+  "name": "shared-configs",
+  "description": "",
+  "version": "1.0.0",
+  "author": "",
+  "license": "ISC",
+  "private": true,
+  "engines": {
+    "node": "^22"
+  },
+  "scripts": {
+    "lint": "eslint . --ext .ts",
+    "lint:fix": "eslint . --ext .ts --fix",
+    "format": "prettier --write .",
+    "test": "NODE_OPTIONS=\"$NODE_OPTIONS --experimental-vm-modules\" npx jest",
+    "test:watch": "NODE_OPTIONS=\"$NODE_OPTIONS --experimental-vm-modules\" npx jest --watch",
+    "build": "npm run build --workspaces --if-present",
+    "prepare": "husky install"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9",
+    "@jest/globals": "^29",
+    "@jest/types": "^29",
+    "@npm/types": "^2.1.0",
+    "@npmcli/git": "^6.0.3",
+    "@npmcli/package-json": "^6.2.0",
+    "ts-config": "workspace:*",
+    "@types/jest": "^29",
+    "@types/node": "^24.0.10",
+    "@types/npmcli__package-json": "^4.0.4",
+    "@types/package-json": "^5.0.0",
+    "@typescript-eslint/parser": "^8.34.0",
+    "eslint": "^9",
+    "eslint-config-prettier": "^10",
+    "eslint-import-resolver-typescript": "^4",
+    "eslint-plugin-import": "^2",
+    "eslint-plugin-jest": "^28.14.0",
+    "eslint-plugin-perfectionist": "^4.15.0",
+    "eslint-plugin-unicorn": "^59",
+    "husky": "^9",
+    "jest": "^29",
+    "lint-staged": "^16",
+    "prettier": "^3.5.3",
+    "syncpack": "^14.0.0-alpha.13",
+    "ts-jest": "^29.4.0",
+    "ts-node": "^10.9.2",
+    "typescript": "~5.8",
+    "typescript-eslint": "^8.34.1"
+  },
+  "dependencies": {
+    "source-map": "^0.7.4",
+    "type-fest": "^4.41.0"
+  },
+  "workspaces": [
+    "configs/*"
+  ]
+}
